@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sameema Jenofer ❤️ Mohammed Bysal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-y:auto;
+    overflow-x:hidden;
+    background:linear-gradient(135deg,#ff006e,#ff4d94,#ff85a2,#ffd6e0);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:30px 10px;
+    position:relative;
+}
+
+/* Floating Hearts */
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    top:0;
+    left:0;
+    z-index:1;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:white;
+    animation:float 8s linear infinite;
+    opacity:0.8;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+
+}
+
+/* Container */
+
+.container{
+    width:95%;
+    max-width:900px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(18px);
+    border-radius:30px;
+    padding:40px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+    z-index:2;
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Title */
+
+.title{
+    font-size:3rem;
+    font-family:'Pacifico',cursive;
+    color:white;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:white;
+    margin-bottom:25px;
+    font-size:1rem;
+    line-height:1.8;
+}
+
+/* Question Box */
+
+.question-box{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.question-number{
+    color:#ff006e;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.question{
+    font-size:1.7rem;
+    color:#333;
+    font-weight:600;
+    margin-bottom:25px;
+    line-height:1.5;
+}
+
+/* Textarea */
+
+textarea{
+    width:100%;
+    height:120px;
+    border:none;
+    outline:none;
+    resize:none;
+    border-radius:20px;
+    background:#fff0f5;
+    padding:18px;
+    font-size:1rem;
+    margin-bottom:25px;
+    color:#444;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+textarea::placeholder{
+    color:#888;
+}
+
+/* Buttons */
+
+.btn-group{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+button{
+    padding:14px 35px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    transition:0.4s;
+}
+
+.yes-btn{
+    background:linear-gradient(45deg,#ff006e,#ff4d94);
+    color:white;
+    box-shadow:0 10px 25px rgba(255,0,110,0.3);
+}
+
+.yes-btn:hover{
+    transform:scale(1.08);
+}
+
+.no-btn{
+    background:#f1f1f1;
+    color:#333;
+    position:relative;
+}
+
+/* Progress */
+
+.progress{
+    width:100%;
+    height:12px;
+    background:#eee;
+    border-radius:20px;
+    margin-top:25px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    width:10%;
+    height:100%;
+    background:linear-gradient(90deg,#ff006e,#ff85a2);
+    transition:0.5s;
+}
+
+/* Final Screen */
+
+.final-screen{
+    display:none;
+}
+
+.love-text{
+    font-size:3rem;
+    color:white;
+    font-family:'Pacifico',cursive;
+    margin-bottom:20px;
+}
+
+.message{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    line-height:1.9;
+    color:#444;
+    font-size:1.1rem;
+}
+
+/* Share Box */
+
+.share-box{
+    margin-top:25px;
+}
+
+.share-link{
+    width:100%;
+    padding:12px;
+    border-radius:15px;
+    border:none;
+    background:#fff0f5;
+    margin-top:10px;
+    text-align:center;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .title{
+        font-size:2.2rem;
+    }
+
+    .question{
+        font-size:1.3rem;
+    }
+
+    .love-text{
+        font-size:2.2rem;
+    }
+
+    .container{
+        padding:20px;
+    }
+
+    button{
+        width:100%;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+
+<div class="hearts" id="hearts"></div>
+
+<!-- Main Container -->
+
+<div class="container">
+
+    <div id="main-screen">
+
+        <h1 class="title">
+            Sameema Jenofer ❤️ Mohammed Bysal
+        </h1>
+
+        <p class="subtitle">
+            9 Beautiful Years of Love 💕<br>
+            A Special Surprise From Sameema To Bysal ❤️
+        </p>
+
+        <!-- Question Box -->
+
+        <div class="question-box">
+
+            <div class="question-number" id="question-number">
+                Question 1 / 10
+            </div>
+
+            <div class="question" id="question">
+                Bysal, are you ready for my forever love questions? 😍
+            </div>
+
+            <!-- Answer Box -->
+
+            <textarea
+            id="answerBox"
+            placeholder="Type your sweet answer here baby 💕"></textarea>
+
+            <!-- Buttons -->
+
+            <div class="btn-group">
+
+                <button class="yes-btn" onclick="nextQuestion()">
+                    Next 💖
+                </button>
+
+                <button
+                class="no-btn"
+                id="noBtn"
+                onmouseover="moveButton()">
+
+                    No 😅
+
+                </button>
+
+            </div>
+
+            <!-- Progress -->
+
+            <div class="progress">
+
+                <div class="progress-bar" id="progress-bar"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Final Screen -->
+
+    <div class="final-screen" id="final-screen">
+
+        <h1 class="love-text">
+            I Love You Bysal ❤️
+        </h1>
+
+        <div class="message">
+
+            Dear Mohammed Bysal ❤️<br><br>
+
+            These 9 years with you are the most precious memories of my life 💖<br><br>
+
+            You are the reason behind my smile every single day 😊💕<br><br>
+
+            Thank you for loving me, supporting me, and staying beside me forever ✨<br><br>
+
+            No matter what happens, my heart will always belong to you ❤️<br><br>
+
+            Forever Yours 💍💕<br><br>
+
+            Sameema Jenofer ❤️ Mohammed Bysal
+
+            <br><br>
+
+            <button class="yes-btn" onclick="sendEmail()">
+                Send Answers 💌
+            </button>
+
+            <div class="share-box">
+
+                <br>
+
+                <button class="yes-btn" onclick="sharePage()">
+                    Share Our Love Story ❤️
+                </button>
+
+                <input
+                type="text"
+                class="share-link"
+                id="pageLink"
+                readonly>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+/* Questions */
+
+const questions = [
+
+"Bysal, are you ready for my forever love questions? 😍",
+
+"Who has loved you for 9 beautiful years? ❤️",
+
+"Who understands your heart more than anyone? 💕",
+
+"Will you stay with Sameema forever? 🌍❤️",
+
+"Who sends you the cutest messages every day? 😊💕",
+
+"Is our love story the best part of your life? ✨",
+
+"Can we continue making beautiful memories forever? 🌹",
+
+"Will you always protect and support me? 🤝💕",
+
+"Can I remain your forever girl? 💍❤️",
+
+"Will you always love Sameema Jenofer? ❤️"
+
+];
+
+/* Current Question */
+
+let currentQuestion = 0;
+
+/* Answers */
+
+let allAnswers = [];
+
+/* Next Question */
+
+function nextQuestion(){
+
+    const answer =
+    document.getElementById("answerBox").value;
+
+    allAnswers.push(
+
+`Question ${currentQuestion + 1}
+
+${questions[currentQuestion]}
+
+Answer:
+${answer}
+
+-----------------------------`
+
+    );
+
+    currentQuestion++;
+
+    document.getElementById("answerBox").value = "";
+
+    if(currentQuestion < questions.length){
+
+        document.getElementById("question").innerHTML =
+        questions[currentQuestion];
+
+        document.getElementById("question-number").innerHTML =
+        `Question ${currentQuestion + 1} / 10`;
+
+        document.getElementById("progress-bar").style.width =
+        `${(currentQuestion + 1) * 10}%`;
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+
+    }
+
+    else{
+
+        document.getElementById("main-screen").style.display = "none";
+
+        document.getElementById("final-screen").style.display = "block";
+
+        startConfetti();
+
+    }
+
+}
+
+/* Send Email */
+
+function sendEmail(){
+
+    let body =
+    "Sameema Jenofer ❤️ Mohammed Bysal Love Answers %0D%0A%0D%0A";
+
+    allAnswers.forEach((item)=>{
+
+        body += item + "%0D%0A%0D%0A";
+
+    });
+
+    window.location.href =
+`mailto:mohammedmeeranm0@gmail.com?subject=9 Years Love Story 💕&body=${body}`;
+
+}
+
+/* Share */
+
+function sharePage(){
+
+    const url = window.location.href;
+
+    document.getElementById("pageLink").value = url;
+
+    if(navigator.share){
+
+        navigator.share({
+            title:"Sameema Jenofer ❤️ Mohammed Bysal",
+            text:"9 Years Beautiful Love Story 💕",
+            url:url
+        });
+
+    }
+    else{
+
+        navigator.clipboard.writeText(url);
+
+        alert("Love Link Copied ❤️");
+
+    }
+
+}
+
+/* Move No Button */
+
+function moveButton(){
+
+    const btn =
+    document.getElementById("noBtn");
+
+    const x =
+    Math.floor(Math.random() * 250) - 100;
+
+    const y =
+    Math.floor(Math.random() * 250) - 100;
+
+    btn.style.transform =
+    `translate(${x}px,${y}px)`;
+
+}
+
+/* Floating Hearts */
+
+function createHearts(){
+
+    const hearts =
+    document.getElementById("hearts");
+
+    setInterval(()=>{
+
+        const heart =
+        document.createElement("div");
+
+        heart.classList.add("heart");
+
+        heart.innerHTML = "💖";
+
+        heart.style.left =
+        Math.random() * 100 + "vw";
+
+        heart.style.fontSize =
+        Math.random() * 20 + 15 + "px";
+
+        heart.style.animationDuration =
+        Math.random() * 4 + 5 + "s";
+
+        hearts.appendChild(heart);
+
+        setTimeout(()=>{
+
+            heart.remove();
+
+        },8000);
+
+    },300);
+
+}
+
+/* Confetti */
+
+function startConfetti(){
+
+    for(let i=0;i<150;i++){
+
+        const confetti =
+        document.createElement("div");
+
+        confetti.innerHTML = "💖";
+
+        confetti.style.position = "absolute";
+
+        confetti.style.left =
+        Math.random() * 100 + "vw";
+
+        confetti.style.top = "-20px";
+
+        confetti.style.fontSize =
+        Math.random() * 25 + 15 + "px";
+
+        confetti.style.animation =
+        `fall ${Math.random() * 3 + 3}s linear forwards`;
+
+        document.body.appendChild(confetti);
+
+        setTimeout(()=>{
+
+            confetti.remove();
+
+        },6000);
+
+    }
+
+}
+
+/* Falling Animation */
+
+const style =
+document.createElement("style");
+
+style.innerHTML = `
+
+@keyframes fall{
+
+    to{
+
+        transform:translateY(120vh)
+        rotate(720deg);
+
+        opacity:0;
+
+    }
+
+}
+
+`;
+
+document.head.appendChild(style);
+
+/* Start Hearts */
+
+createHearts();
+
+/* Current Link */
+
+document.getElementById("pageLink").value =
+window.location.href;
+
+</script>
+
+</body>
+</html>
